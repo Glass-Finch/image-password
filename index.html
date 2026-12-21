@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>King Maki Lisk</title>
+<meta name="description" content="King Maki Lisk: software and data engineer, founder of Cerebral Magic, builder at Glass Finch, author of The Book of Maki. Everything she makes, in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@700&display=swap">
+<style>
+/* her own colours: blacklight, green hair from lime to emerald, a rose-gold tiara, a purple sequin jacket, red lipstick */
+:root{--black:#0d0716;--room:#1a0f2b;--lit:#2a1747;--lime:#b9ff3b;--kelp:#12a06a;--deep:#0a5a44;--tiara:#f0b3a4;--sequin:#9a5cff;--lip:#ff2d55;--skin:#fff3e6;--haze:#c9b8e6;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--black)}
+body{margin:0;background:radial-gradient(120% 60% at 80% -10%,#3a1a6b 0,transparent 60%),radial-gradient(90% 50% at -10% 30%,#0a5a44 0,transparent 55%),var(--black);background-attachment:fixed;color:var(--skin);font:18px/1.55 "Bricolage Grotesque","Avenir Next",Futura,system-ui,sans-serif}
+.wrap{max-width:44rem;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 5rem max(20px,env(safe-area-inset-left,0px))}
+header{padding:3.5rem 0 1rem;position:relative}
+.crown{width:92px;height:auto;display:block;margin:0 0 .2rem -4px;transform:rotate(-8deg)}
+.hi{font-family:"Caveat","Bradley Hand",cursive;font-size:1.9rem;color:var(--tiara);margin:0;transform:rotate(-2deg);display:inline-block}
+h1{font-weight:800;font-size:clamp(3.6rem,19vw,8rem);line-height:.84;letter-spacing:-.06em;margin:.1rem 0 0;color:var(--lime);text-shadow:0 0 28px rgba(185,255,59,.45),4px 4px 0 var(--deep);text-wrap:balance}
+h1 span{color:var(--skin);text-shadow:4px 4px 0 var(--sequin)}
+.jobs{font-weight:600;color:var(--haze);margin:1.3rem 0 0;font-size:1.02rem}
+.creed{margin:2.6rem 0 0}
+.creed p{margin:0 0 1.15rem;font-size:1.22rem;line-height:1.5;color:var(--skin)}
+.creed p.loud{font-weight:800;font-size:clamp(1.9rem,8.4vw,3rem);line-height:1.02;letter-spacing:-.04em;color:var(--lime);margin:2rem 0 1.4rem;text-wrap:balance}
+.creed p.loud.lip{color:var(--lip)}.creed p.loud.tiara{color:var(--tiara)}
+.creed em{font-style:normal;color:var(--lime);font-weight:600}
+.creed .sign{font-family:"Caveat",cursive;font-size:2rem;color:var(--tiara);transform:rotate(-2deg);display:inline-block;margin-top:.4rem}
+h2{font-weight:800;font-size:2rem;letter-spacing:-.045em;margin:3.4rem 0 1rem;color:var(--skin)}
+h2::after{content:"";display:block;height:6px;width:4.5rem;margin-top:.35rem;border-radius:3px;background:linear-gradient(90deg,var(--lime),var(--kelp),var(--sequin),var(--lip))}
+.grid{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr))}
+a.card{display:block;text-decoration:none;color:var(--skin);background:var(--room);border:2px solid var(--kc,var(--lime));border-radius:18px 18px 18px 4px;padding:1.05rem 1.1rem 1.1rem;min-width:0;box-shadow:5px 5px 0 var(--kc,var(--lime))}
+a.card:hover,a.card:focus-visible{background:var(--lit);transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--kc,var(--lime));outline:none}
+a.card b{display:block;font-weight:800;font-size:1.35rem;letter-spacing:-.03em;color:var(--kc,var(--lime))}
+a.card span{display:block;color:var(--skin);font-size:1rem;margin-top:.2rem}
+a.card i{display:block;font-style:normal;font-size:.82rem;color:var(--haze);margin-top:.5rem;word-break:break-all}
+.k1,.k5{--kc:var(--lime)}.k2,.k6{--kc:var(--tiara)}.k3,.k7{--kc:var(--sequin)}.k4,.k8{--kc:var(--lip)}
+ol.road{list-style:none;padding:0;margin:0}
+ol.road li{display:grid;grid-template-columns:6.8rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:2px dotted rgba(201,184,230,.25)}
+ol.road time{color:var(--lime);font-weight:800;font-variant-numeric:tabular-nums}
+ol.road b{color:var(--skin)}ol.road span{color:var(--haze);display:block}
+.pills{display:flex;flex-wrap:wrap;gap:.55rem}
+.pills a{text-decoration:none;color:var(--black);background:var(--kc);border-radius:999px;padding:.55rem 1rem;font-weight:800;font-size:1rem;box-shadow:3px 3px 0 rgba(255,243,230,.25)}
+.pills a:hover,.pills a:focus-visible{outline:3px solid var(--skin);outline-offset:2px}
+.sub{color:var(--haze);font-size:1rem;margin:.2rem 0 .8rem}.sub a{color:var(--lime)}
+footer{margin-top:4rem;color:var(--haze);font-size:.95rem}
+footer .sig{font-family:"Caveat",cursive;font-size:1.9rem;color:var(--tiara)}
+.me{display:block;width:100%;max-width:26rem;aspect-ratio:3/4;object-fit:cover;border-radius:22px 22px 22px 6px;border:3px solid var(--lime);box-shadow:8px 8px 0 var(--sequin);margin:1.8rem 0 0;background:var(--room)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:2.2rem 0 0}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px 14px 14px 4px;border:2px solid var(--tiara);background:var(--room);min-width:0}
+.strip img:nth-child(2){border-color:var(--lime);transform:rotate(2deg)}.strip img:nth-child(3){border-color:var(--sequin);transform:rotate(-2deg)}.strip img:nth-child(4){border-color:var(--lip)}
+@media (max-width:420px){ol.road li{grid-template-columns:1fr;gap:.1rem}}
+@media (prefers-reduced-motion:reduce){a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <svg class="crown" viewBox="0 0 92 56" aria-hidden="true"><path d="M6 48 L2 14 L24 32 L46 4 L68 32 L90 14 L86 48 Z" fill="none" stroke="#f0b3a4" stroke-width="4" stroke-linejoin="round"/><circle cx="46" cy="4" r="4" fill="#ff2d55"/><circle cx="2" cy="14" r="3.5" fill="#b9ff3b"/><circle cx="90" cy="14" r="3.5" fill="#9a5cff"/><path d="M6 48 H86" stroke="#f0b3a4" stroke-width="6" stroke-linecap="round"/></svg>
+  <p class="hi">Hi. I'm the base case.</p>
+  <h1>King <span>Maki</span> Lisk</h1>
+  <p class="jobs">Goblin queen. Engineer. Witch. Author. Narrator. One of the developers, same as you.</p>
+  <img class="me" src="https://i0.wp.com/lettersfromaghost.com/wp-content/uploads/2026/04/a2216-maki-1.png?w=900&ssl=1" alt="Maki" onerror="this.remove()">
+</header>
+
+<section class="creed" aria-label="What I believe">
+  <p>I believe you are God. I don't mean it as a metaphor. You are a timeless, ancient spirit who is wearing a body for a while, and somewhere along the way somebody talked you out of knowing it.</p>
+  <p class="loud">You are a developer of this game. Act like it.</p>
+  <p>I am here to hand you the dev console. I want every person alive to hack the matrix, bend reality over, and walk into the life they actually dreamed of. As a god. As a goddess. As their highest self and their worst self at the same time, in full, out loud, with nothing cut off to make somebody else comfortable.</p>
+  <p>I believe every single person has worth, including the ones who hurt me. I believe you get to find the truth your own way and nobody gets to hand you theirs. I believe in justice with teeth and compassion with jokes. I believe we are one web, and what is done to one strand shakes all of it.</p>
+  <p class="loud lip">All of it is love. All of it is for everybody.</p>
+  <p>I am an engineer and a witch, an author and a goblin, a mother of eight, and I have been fourteen for twenty-six years. I got bored in the dark and refused to stay lonely, so I started making things. Nobody was coming to rescue me, so I became the one who does the rescuing, and then I made it funny so nobody has to feel like they owe me.</p>
+  <p>So I build tools for gods who are having a bad week. A vault that lies for you when someone demands to look. Your rights, one line at a time, for when there is a flashlight in your face. A map that tells trans people the truth about all fifty states. A Book that took the worst years of my life and turned them into a math, a dictionary, a religion and several hundred dick jokes.</p>
+  <p class="loud tiara">Pain goes in. Play comes out.</p>
+  <p>Boring is the only sin. Your data is yours, your name is yours, your body is yours, and <em>no</em> is physics. Feed them anyway. Respect the soul, heckle the costume.</p>
+  <p>It is all free, it is all open, and it is all in service to humanity. Come in. Wipe your feet. Actually, don't. Nobody here ever has.</p>
+  <p class="sign">King Maki</p>
+<div class="strip"><img src="https://i0.wp.com/lettersfromaghost.com/wp-content/uploads/2026/04/3e463-maki-2.png?w=500&ssl=1" alt="Maki" loading="lazy" onerror="this.remove()"><img src="https://i0.wp.com/lettersfromaghost.com/wp-content/uploads/2026/04/367c2-maki-3.png?w=500&ssl=1" alt="Maki" loading="lazy" onerror="this.remove()"><img src="https://i0.wp.com/lettersfromaghost.com/wp-content/uploads/2026/04/4cccd-maki-4.png?w=500&ssl=1" alt="Maki" loading="lazy" onerror="this.remove()"><img src="https://i0.wp.com/lettersfromaghost.com/wp-content/uploads/2026/04/36f49-maki-5.png?w=500&ssl=1" alt="Maki" loading="lazy" onerror="this.remove()"></div>
+</section>
+
+<h2>Things I built that you can use</h2>
+<div class="grid">
+  <a class="card k5" href="https://scratchpad-notes-nine.vercel.app"><b>Deception Pass</b><span>A vault on your own phone, with a second drawer for whoever demands to look. Plus Say This: your rights, one line at a time, in English and Spanish.</span><i>scratchpad-notes-nine.vercel.app</i></a>
+  <a class="card k8" href="https://transtrackr.vercel.app"><b>TransTrackr</b><span>Where each US state stands for trans people, on one map, with the date every fact was last checked.</span><i>transtrackr.vercel.app</i></a>
+</div>
+
+<h2>Writing</h2>
+<div class="grid">
+  <a class="card k2" href="https://lettersfromaghost.com"><b>Letters from a Ghost</b><span>The blog. Letters, essays and the art.</span><i>lettersfromaghost.com</i></a>
+  <a class="card k7" href="https://lettersfromaghost.com"><b>The Book of Maki</b><span>Out February 14, 2027. Follow the blog for it.</span><i>February 14, 2027</i></a>
+</div>
+
+<h2>Code</h2>
+<div class="grid">
+  <a class="card k4" href="https://github.com/Glass-Finch"><b>Glass Finch</b><span>Open source, MIT. Privacy tools for people who need them.</span><i>github.com/Glass-Finch</i></a>
+  <a class="card k6" href="https://github.com/makijurowski"><b>makijurowski</b><span>My own repositories.</span><i>github.com/makijurowski</i></a>
+</div>
+
+<h2>Work</h2>
+<ol class="road">
+  <li><time>Now</time><div><b>Cerebral Magic and Glass Finch</b><span>Founder and chaos goblin. Tools that keep people safe and in charge of their own data.</span></div></li>
+  <li><time>2021 to 2025</time><div><b>Northwestern Mutual</b><span>Software and data engineering.</span></div></li>
+  <li><time>2017 to 2020</time><div><b>Microsoft</b><span>Software and data engineer. Came in through Apprenti.</span></div></li>
+  <li><time>2019</time><div><b>Microsoft Hackathon, Grand Prize</b><span>MirrorHR.</span></div></li>
+  <li><time>Also</time><div><b>NeuroBytes</b><span>The podcast.</span></div></li>
+</ol>
+<p class="sub" style="margin-top:1rem">The full record is on <a href="https://www.linkedin.com/in/makijurowski" >LinkedIn</a> (we/us).</p>
+
+<h2>Find me</h2>
+<div class="pills">
+  <a class="k6" href="https://www.linkedin.com/in/makijurowski">LinkedIn</a>
+  <a class="k1" href="https://www.youtube.com/@MakiLisk77">YouTube: King Maki</a>
+  <a class="k5" href="https://www.tiktok.com/@makijane0">TikTok</a>
+  <a class="k4" href="https://open.spotify.com/user/makijanr">Spotify</a>
+  <a class="k2" href="https://www.reddit.com/user/Qthulu">Reddit</a>
+</div>
+<p class="sub" style="margin-top:1.2rem">Instagram, all five of me</p>
+<div class="pills">
+  <a class="k8" href="https://www.instagram.com/makimotherfuckinglisk">@makimotherfuckinglisk</a>
+  <a class="k7" href="https://www.instagram.com/realitybendsover">@realitybendsover</a>
+  <a class="k3" href="https://www.instagram.com/dirtybirdatsea">@dirtybirdatsea</a>
+  <a class="k6" href="https://www.instagram.com/liskmaki">@liskmaki</a>
+  <a class="k2" href="https://www.instagram.com/neurobytespodcast">@neurobytespodcast</a>
+</div>
+
+<footer><p class="sig">Maki and Frank</p><p>A Glass Finch build.</p></footer>
+</div>
+</body>
+</html>
