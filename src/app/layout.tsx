@@ -4,7 +4,6 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'Image Knowledge Challenge',
   description: 'A password-protected landing page using image-based knowledge authentication',
-  robots: 'noindex, nofollow',
 }
 
 export default function RootLayout({
