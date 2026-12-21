@@ -4,6 +4,8 @@
 
 Passwords ask you to remember something meaningless. This asks what you already remember: pick the right pictures, answer what only the invited would know, and you are in. It is a Next.js app with themeable challenges and analytics, made for family pages, invitations and anything meant for a known circle.
 
+The theme it ships with is **Yu-Gi-Oh! Trials of the Fairies**: a fairy-deck building challenge. The visitor studies fifteen Fairy-type cards, then proves they belong by completing the deck across three rounds of Monster, Spell and Trap cards. The whole Yu-Gi-Oh system is content, not code, so the same engine runs any theme you drop in. See [Current Theme: Yu-Gi-Oh Fairy Deck](#current-theme-yu-gi-oh-fairy-deck) for how it is wired.
+
 ## Who This Is For
 
 - **Someone who wants to let the right people in without a password.** A family page, a party invitation, a memorial: the visitors already know the answers, because they were there.
@@ -32,7 +34,7 @@ still listed here is a stale copy and can be deleted.
 - **Study Phase**: Pre-challenge image examination with progressive loading
 - **Multi-Round Challenge**: Configurable difficulty progression (default: 3 rounds)
 - **Mobile Optimized**: Double-tap zoom, responsive design
-- **Theme System**: JSON-based content configuration
+- **Theme System**: JSON-based content configuration, shipping the Yu-Gi-Oh Trials of the Fairies deck by default
 - **Analytics**: User behavior, geographic, and device tracking
 - **Error Recovery**: Error boundaries with user-friendly fallbacks
 
@@ -251,9 +253,26 @@ Run tests with `npm test` or `npm test -- --watch` for development.
 
 ## Current Theme: Yu-Gi-Oh Fairy Deck
 
-The platform demonstrates a Yu-Gi-Oh card knowledge verification system with three challenge rounds (Monster, Spell, Trap cards) using a fairy deck theme.
+The shipped theme is **Yu-Gi-Oh! Trials of the Fairies**, a fairy-deck building challenge. A visitor who grew up on the game recognises the cards; a stranger does not, and that is the gate.
 
-To create a new theme, replace the JSON configuration, image assets, and metadata without modifying any code.
+**How the round plays:**
+
+1. **Study phase.** Fifteen Fairy-type reference cards are laid out to examine. These are the deck the visitor is proving they know.
+2. **Three challenge rounds**, in order:
+   - **Monster Cards**: pick the Fairy monster that belongs in the deck, not the impostor.
+   - **Spell Cards**: pick the Spell that supports the deck.
+   - **Trap Cards**: pick the Trap that protects it.
+3. **Deck complete.** Clear all three rounds and the door opens to the destination behind the gate.
+
+**Where it is wired:**
+
+| Piece | File | What it sets |
+| --- | --- | --- |
+| Deck and visuals | `src/config/collection-configs.ts` | The fifteen `fairy-1` … `fairy-15` reference cards, theme colours, success message |
+| Round order and copy | `public/config/text/en.json` | Title (`Yu-Gi-Oh! Trials of the Fairies`), the `monster` / `spell` / `trap` round types and their card labels, every line of on-screen text |
+| Card images | `public/images/items/` | `reference/` (the fifteen Fairy cards), `correct/` (valid cards per round), `distractors/` (wrong cards) |
+
+To build a different theme, replace the JSON configuration, the image assets and the metadata. No code changes are needed: the Yu-Gi-Oh deck is data the engine reads, not logic baked into it.
 
 ## License
 
