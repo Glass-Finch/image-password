@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://image-password.vercel.app"><strong>Live demo: image-password.vercel.app</strong></a>
+</p>
+
+<p align="center">
   <img alt="Next.js 14" src="https://img.shields.io/badge/Next.js-14-000?style=flat-square">
   <img alt="React 18" src="https://img.shields.io/badge/React-18-5fe3d6?style=flat-square">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-a78bfa?style=flat-square">
@@ -103,10 +107,18 @@ src/
 │   ├── useAnalytics.ts
 │   ├── useGameState.ts
 │   └── useText.ts
+├── utils/
+│   ├── gameErrors.ts           # Error constants and validation
+│   ├── analyticsUtils.ts       # Analytics helpers
+│   └── gameLogic.ts            # Round generation
 └── types/game.ts
 
 public/
-├── images/items/               # Theme assets (reference / correct / distractors)
+├── images/items/               # Theme assets
+│   ├── reference/              # Study collection (exactly 15 items)
+│   ├── correct/                # Valid answers (15+ per category)
+│   └── distractors/            # Wrong answers (70+ items)
+├── items.json                  # Image metadata
 └── config/text/en.json         # Theme text: title, round labels, every on-screen line
 ```
 
@@ -144,6 +156,60 @@ npm test             # Test suite
 ```
 
 See [CODE-STYLE.md](CODE-STYLE.md) for conventions, [BRAND-KIT.md](BRAND-KIT.md) for the Monokai palette, and [STYLE-GUIDE.md](STYLE-GUIDE.md) for how the copy is allowed to sound.
+
+## Building a new theme
+
+The engine is theme-agnostic. A new theme is three things, no code:
+
+**Text (`public/config/text/en.json`):**
+
+```json
+{
+  "game": { "title": "Your Challenge Title", "subtitle": "Prove your expertise" },
+  "rounds": {
+    "types": ["category1", "category2", "category3"],
+    "labels": { "category1": "Category 1", "category2": "Category 2", "category3": "Category 3" }
+  }
+}
+```
+
+**Images (`public/images/items/`):** `reference/` (exactly 15 study items), `correct/` (15+ valid choices per category), `distractors/` (70+ wrong choices).
+
+**Metadata (`public/items.json`):**
+
+```json
+[
+  { "id": "item-001", "image": "/images/items/reference/item-001.jpg", "item_type": "reference", "tags": ["reference"] }
+]
+```
+
+Swap those three and the Yu-Gi-Oh deck becomes anything you want.
+
+## Analytics
+
+Optional, via Supabase. Run `supabase-schema.sql` in your Supabase project to create `game_sessions` and `round_attempts` with indexes and views.
+
+**Tracked per session:** geographic (IP-based), device (browser, OS, screen), traffic attribution (referrer, UTM), new vs returning. **Per round:** performance, timing, selection accuracy by category.
+
+```sql
+-- Geographic performance
+SELECT country, COUNT(*) AS sessions, ROUND(AVG(total_duration)/1000) AS avg_seconds
+FROM game_sessions WHERE country IS NOT NULL GROUP BY country;
+```
+
+Analytics is non-blocking: if it fails, gameplay is unaffected.
+
+## Deployment
+
+**Vercel:** connect the repo, add the environment variables in the dashboard, deploy on push to `main`. **Database:** create a Supabase project, run `supabase-schema.sql` in the SQL editor, add the connection details to the environment.
+
+## Testing
+
+43 tests cover game logic and round generation, analytics tracking, error-boundary behavior, and the pure utility functions. Run with `npm test`, or `npm test -- --watch` during development.
+
+## Projects that used to live here
+
+Deception Pass and the King Maki Lisk hub were once kept on branches of this repo. They have their own homes now: [Glass-Finch/DeceptionPass](https://github.com/Glass-Finch/DeceptionPass) and [makijurowski/KingMakiLisk](https://github.com/makijurowski/KingMakiLisk). Any `deception-pass` or `maki-hub` branch still listed here is a stale copy and can be deleted.
 
 ## Licence
 
