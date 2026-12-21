@@ -2,6 +2,22 @@
 
 A Next.js application that uses image-based knowledge challenges for user verification. Features theme-agnostic architecture with comprehensive analytics.
 
+## Who This Is For
+
+- **Someone who wants to let the right people in without a password.** A family page, a party invitation, a memorial: the visitors already know the answers, because they were there.
+- **A person who cannot manage passwords well,** for reasons of age, disability or stress, and can recognise a picture.
+- **A builder** who wants a themeable knowledge-challenge gate with analytics to drop in front of their own content.
+
+## Why Contribute
+
+- **Accessibility.** Image challenges need solid alternatives for people who cannot see the images. That work is not finished.
+- **Security review.** Shared-knowledge gates are only as strong as the knowledge is private. Clear guidance and rate limiting are welcome.
+- **Themes.** The architecture is theme-agnostic; new themes are the easiest way to start.
+
+## The Larger Idea
+
+Passwords ask people to remember something meaningless. This asks what they already remember. The same idea, memories as keys, was carried much further in [Deception Pass](https://github.com/Glass-Finch/DeceptionPass), where five remembered answers unlock an encrypted vault.
+
 ## Projects That Used to Live Here
 
 Deception Pass and the King Maki Lisk hub were once kept on branches of this repo. They have their own repositories
