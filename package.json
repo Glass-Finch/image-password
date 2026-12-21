@@ -4,7 +4,7 @@
   "description": "An image-based password-protected landing page.",
   "main": "index.js",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "scripts": {
     "dev": "next dev",
@@ -32,9 +32,9 @@
     "@types/react-dom": "^18.3.7",
     "autoprefixer": "^10.4.21",
     "eslint": "^8.57.1",
-    "eslint-config-next": "^14.2.32",
+    "eslint-config-next": "^14.2.35",
     "framer-motion": "^10.18.0",
-    "next": "^14.2.32",
+    "next": "^14.2.35",
     "postcss": "^8.5.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
