@@ -1,6 +1,8 @@
 # Image Password Authentication Platform
 
-A Next.js application that uses image-based knowledge challenges for user verification. Features theme-agnostic architecture with comprehensive analytics.
+**A door that opens for the people who were there.**
+
+Passwords ask you to remember something meaningless. This asks what you already remember: pick the right pictures, answer what only the invited would know, and you are in. It is a Next.js app with themeable challenges and analytics, made for family pages, invitations and anything meant for a known circle.
 
 ## Who This Is For
 
@@ -256,3 +258,13 @@ To create a new theme, replace the JSON configuration, image assets, and metadat
 ## License
 
 MIT License
+
+## Who makes this
+
+**Maki Lisk** (King Maki Lisk) is a software and data engineer who came up through Apprenti at Microsoft and went on to Northwestern Mutual. She is also an author, an artist, a mother of eight, and a write-in candidate for president. She designs and directs everything in this repository.
+
+**Glass Finch Development Studios** is her open-source studio. It builds privacy and safety tools for people who need them and gives them away under the MIT licence.
+
+**Cerebral Magic** is the company she founded in 2026. It is the home of her healing, coaching and creative work: [CerebralMagic.co](https://cerebralmagic.co).
+
+Everything she makes is in one place at [king-maki-lisk.vercel.app](https://king-maki-lisk.vercel.app).
