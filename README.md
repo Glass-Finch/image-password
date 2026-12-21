@@ -2,17 +2,16 @@
 
 A Next.js application that uses image-based knowledge challenges for user verification. Features theme-agnostic architecture with comprehensive analytics.
 
-## Other Projects on Branches of This Repo
+## Another Project on a Branch of This Repo
 
-Two separate projects are kept on their own branches here. They share no code with the app on `main`, and each
-branch has its own README.
+One separate project is still kept on its own branch here until it gets its own repository. It shares no code with
+the app on `main`, and the branch has its own README.
 
 | Branch | Project |
 | --- | --- |
 | `deception-pass` | Deception Pass, a local-first, encrypted know-your-rights and evidence vault (Vite + TypeScript, no server) |
-| `maki-hub` | The hub site for King Maki Lisk and the Glass Finch builds |
 
-Pushes to those branches produce failed preview builds on this repo's Vercel project, because that project expects
+Pushes to that branch produce failed preview builds on this repo's Vercel project, because that project expects
 the Next.js app on `main`. Those failures do not affect production.
 
 ## Core Features
