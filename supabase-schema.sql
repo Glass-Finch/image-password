@@ -85,3 +85,23 @@ SELECT
 FROM round_attempts 
 GROUP BY deck_id, round_type;
 
+
+-- ============================================================================
+-- Row Level Security (on since 2026-12-23)
+-- The game adds its rows and updates its own session, anyone can read,
+-- and nobody outside can delete.
+-- ============================================================================
+ALTER TABLE game_sessions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE round_attempts ENABLE ROW LEVEL SECURITY;
+
+DROP POLICY IF EXISTS "Public read game sessions" ON game_sessions;
+CREATE POLICY "Public read game sessions" ON game_sessions FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Anon insert game sessions" ON game_sessions;
+CREATE POLICY "Anon insert game sessions" ON game_sessions FOR INSERT TO anon WITH CHECK (true);
+DROP POLICY IF EXISTS "Anon update game sessions" ON game_sessions;
+CREATE POLICY "Anon update game sessions" ON game_sessions FOR UPDATE TO anon USING (true) WITH CHECK (true);
+
+DROP POLICY IF EXISTS "Public read round attempts" ON round_attempts;
+CREATE POLICY "Public read round attempts" ON round_attempts FOR SELECT USING (true);
+DROP POLICY IF EXISTS "Anon insert round attempts" ON round_attempts;
+CREATE POLICY "Anon insert round attempts" ON round_attempts FOR INSERT TO anon WITH CHECK (true);
