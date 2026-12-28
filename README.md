@@ -37,16 +37,6 @@ The theme it ships with is **Yu-Gi-Oh! Trials of the Fairies**, a fairy-deck bui
 
 Passwords ask people to remember something meaningless. This asks what they already remember. The same idea, memories as keys, got carried much further in **[Deception Pass](https://github.com/Glass-Finch/DeceptionPass)**, where five remembered answers unlock an encrypted vault for someone in danger. This repo is where that idea first learned to walk.
 
-## The family
-
-This is one of a small family of tools from the same studio. The whole thing has a front door.
-
-| Project | What it does | Why it belongs here |
-| --- | --- | --- |
-| **[King Maki Lisk](https://github.com/makijurowski/KingMakiLisk)** | The hub. One page that links to everything and answers to nobody. | The front door this repo is a room behind. |
-| **[Deception Pass](https://github.com/Glass-Finch/DeceptionPass)** | A local-first encrypted vault with know-your-rights cards. | Where "memories are the key" grew up and got serious. |
-| **[Starwoven](https://github.com/Glass-Finch/starwoven-site)** | Five AI oracles answer one question, a sixth weaves them together. | The Cerebral Magic wing of the same studio. |
-
 ## Core features
 
 - **Study phase**: pre-challenge image examination with progressive loading.
@@ -219,11 +209,7 @@ The code is **MIT**. The Yu-Gi-Oh card images are Konami's and are used here onl
 
 We are **Maki Lisk** (King Maki Lisk), a software and data engineer who came up through Apprenti at Microsoft and went on to Northwestern Mutual. We are also an author, an artist, a mother of eight, and a write-in candidate for president. We design and direct everything in this repository.
 
-**Glass Finch Development Studios** is our studio: one founder, no investors, and the work of whole teams shipped by one person.  
-It makes proof that God exists and a way in for everyone, websites built around one person at a time, games, and tools for people who are being watched, controlled or erased.  
-Every line is open source and free, so anyone can read exactly what it does: [github.com/Glass-Finch](https://github.com/Glass-Finch).
-
-**Cerebral Magic** is the company we founded in 2026. It is the home of our healing, coaching and creative work: [CerebralMagic.co](https://cerebralmagic.co).
+Glass Finch Development Studios and Cerebral Magic are ours too. Who we are, and how everything we build fits together, is told once, on [the King Maki Lisk README](https://github.com/makijurowski/KingMakiLisk#the-family).
 
 <!-- The same footer closes every README we have. -->
 ---
