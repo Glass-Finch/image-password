@@ -15,6 +15,10 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-ffd86b?style=flat-square">
 </p>
 
+<p align="center">
+  <a href="https://yugioh.shubadub.com"><img src="docs/site/trials-of-the-fairies.webp" alt="Yu-Gi-Oh! Trials of the Fairies: a reference deck of cards beside the button that starts the challenge" width="640"></a>
+</p>
+
 ---
 
 Passwords make you remember something meaningless. This makes you remember something you already know: pick the right pictures, answer what only the invited could know, and you are in. It is a Next.js app with themeable challenges and analytics, built for family pages, invitations, memorials, and anything meant for a known circle instead of the entire internet.
