@@ -131,11 +131,9 @@ The shipped theme is **Yu-Gi-Oh! Trials of the Fairies**, a fairy-deck building 
 
 **Where it is wired:**
 
-| Piece | File | What it sets |
-| --- | --- | --- |
-| Deck and visuals | `src/config/collection-configs.ts` | The fifteen `fairy-1` … `fairy-15` reference cards, theme colours, success message |
-| Round order and copy | `public/config/text/en.json` | Title (`Yu-Gi-Oh! Trials of the Fairies`), the `monster` / `spell` / `trap` round types and their card labels, every line of text |
-| Card images | `public/images/items/` | `reference/` (the fifteen Fairy cards), `correct/` (valid cards per round), `distractors/` (wrong cards) |
+- **Deck and visuals**: File: `src/config/collection-configs.ts` · What it sets: The fifteen `fairy-1` … `fairy-15` reference cards, theme colours, success message
+- **Round order and copy**: File: `public/config/text/en.json` · What it sets: Title (`Yu-Gi-Oh! Trials of the Fairies`), the `monster` / `spell` / `trap` round types and their card labels, every line of text
+- **Card images**: File: `public/images/items/` · What it sets: `reference/` (the fifteen Fairy cards), `correct/` (valid cards per round), `distractors/` (wrong cards)
 
 To build a different theme, replace the JSON configuration, the image assets and the metadata. No code changes needed: the Yu-Gi-Oh deck is data the engine reads, not logic baked into it.
 
